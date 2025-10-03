@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Esquina del Sabor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>LA ESQUINA DEL SABOR</h1>
+    <p class="slogan">SABOR QUE TE HACE VOLVER</p>
+  </header>
+
+  <main>
+    <!-- Paso 1: Menú principal -->
+    <section id="step1" class="step active">
+      <h2>Elige tu menú</h2>
+      <div class="options">
+        <label>
+          <input type="radio" name="menu" value="Broaster">
+          <img src="images/menu_broaster.jpg" alt="Broaster">
+          <p>Broaster</p>
+        </label>
+
+        <label>
+          <input type="radio" name="menu" value="Hamburguesa">
+          <img src="images/menu_hamburguesa.jpg" alt="Hamburguesa">
+          <p>Hamburguesa</p>
+        </label>
+
+        <label>
+          <input type="radio" name="menu" value="Salchipapa">
+          <img src="images/menu_salchipapa.jpg" alt="Salchipapa">
+          <p>Salchipapa</p>
+        </label>
+
+        <label>
+          <input type="radio" name="menu" value="Mollejita">
+          <img src="images/menu_mollejita.jpg" alt="Mollejita">
+          <p>Mollejita</p>
+        </label>
+
+        <label>
+          <input type="radio" name="menu" value="Pollo a la Plancha">
+          <img src="images/menu_pollo_plancha.jpg" alt="Pollo a la plancha">
+          <p>Pollo a la plancha</p>
+        </label>
+
+        <label>
+          <input type="radio" name="menu" value="Caldo de Gallina">
+          <img src="images/menu_caldo_gallina.jpg" alt="Caldo de Gallina">
+          <p>Caldo de Gallina</p>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="btn-step1-next">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- Paso 2: Detalle -->
+    <section id="step2" class="step">
+      <h2 id="step2-title">Opciones</h2>
+      <div id="options-container" class="options"></div>
+
+      <div class="actions">
+        <button id="btn-step2-prev">Atrás</button>
+        <button id="btn-step2-next">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- Paso 2b: Cremas -->
+    <section id="step2-cremas" class="step">
+      <h2>Elige tus cremas / acomp.</h2>
+      <div class="options" id="cremas-container"></div>
+
+      <div class="actions">
+        <button id="btn-cremas-prev">Atrás</button>
+        <button id="btn-cremas-next">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- Paso 3: Bebidas -->
+    <section id="step3" class="step">
+      <h2>Elige tu bebida (opcional)</h2>
+      <div class="options" id="bebidas-container">
+        <label>
+          <input type="radio" name="bebida" value="Guaraná">
+          <img src="images/bebida_guarana.jpg" alt="Guaraná">
+          <p>Guaraná</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Pepsi">
+          <img src="images/bebida_pepsi.jpg" alt="Pepsi">
+          <p>Pepsi</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Concordia Piña">
+          <img src="images/bebida_concordia_pina.jpg" alt="Concordia Piña">
+          <p>Concordia Piña</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Concordia Fresa">
+          <img src="images/bebida_concordia_fresa.jpg" alt="Concordia Fresa">
+          <p>Concordia Fresa</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Fanta Naranja">
+          <img src="images/bebida_fanta_naranja.jpg" alt="Fanta Naranja">
+          <p>Fanta Naranja</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Fanta Fresa">
+          <img src="images/bebida_fanta_fresa.jpg" alt="Fanta Fresa">
+          <p>Fanta Fresa</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Coca Cola">
+          <img src="images/bebida_cola.jpg" alt="Coca Cola">
+          <p>Coca Cola</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Inca Kola">
+          <img src="images/bebida_inca.jpg" alt="Inca Kola">
+          <p>Inca Kola</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Sporade">
+          <img src="images/bebida_sporade.jpg" alt="Sporade">
+          <p>Sporade</p>
+        </label>
+        <label>
+          <input type="radio" name="bebida" value="Agua Cielo">
+          <img src="images/bebida_agua.jpg" alt="Agua Cielo">
+          <p>Agua Cielo</p>
+        </label>
+      </div>
+
+      <div id="frio-opcion" class="options hidden">
+        <h3>¿Cómo desea su bebida?</h3>
+        <label>
+          <input type="radio" name="frio" value="Helada">
+          <p>Helada</p>
+        </label>
+        <label>
+          <input type="radio" name="frio" value="Sin Helar">
+          <p>Sin helar</p>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="btn-step3-prev">Atrás</button>
+        <button id="btn-step3-next">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- Paso 4: Datos -->
+    <section id="step4" class="step">
+      <h2>Datos de entrega</h2>
+      <input id="nombre" type="text" placeholder="Tu nombre">
+      <input id="direccion" type="text" placeholder="Dirección">
+      <input id="telefono" type="text" placeholder="Teléfono">
+
+      <div class="actions">
+        <button id="btn-step4-prev">Atrás</button>
+        <button id="btn-step4-next">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- Paso 5: Pago -->
+    <section id="step5" class="step">
+      <h2>Método de pago</h2>
+      <div class="options">
+        <label>
+          <input type="radio" name="pago" value="Efectivo">
+          <p>Efectivo</p>
+        </label>
+        <label>
+          <input type="radio" name="pago" value="Yape" id="pago_yape">
+          <p>Yape</p>
+        </label>
+        <label class="disabled">
+          <input type="radio" name="pago" value="Tarjeta" disabled>
+          <p>Tarjeta (No disponible)</p>
+        </label>
+      </div>
+
+      <div id="qr-container" class="hidden">
+        <img src="images/qr_yape.jpg" alt="QR Yape" class="qr">
+        <div>
+          <label for="pago-captura">Adjuntar captura del pago (opcional):</label>
+          <input id="pago-captura" type="file" accept="image/*">
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btn-step5-prev">Atrás</button>
+        <button id="btn-finalizar">Finalizar pedido</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 La Esquina del Sabor</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
